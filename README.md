@@ -2,7 +2,6 @@
 
 This folder contains the main eight-panel comparison only. All graph components are retained. The Marmoset #2 largest-component sensitivity test is not included.
 
-![Eight-panel comparison](FigS1_size_normalized_8panels.png)
 
 ## Essential files
 
